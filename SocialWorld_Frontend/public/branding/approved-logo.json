@@ -1,0 +1,17 @@
+{
+  "source": "User-supplied inline PNG; exact original bytes",
+  "file": "socialworld-approved-logo.png",
+  "width": 169,
+  "height": 111,
+  "byteLength": 23238,
+  "sha256": "fcfaf9dcc11e4076a8c7fadf76e8eac93b1e9d2f606abc6e2a5d7033f8be1762",
+  "mode": "static",
+  "iconViewport": {
+    "x": 42,
+    "y": 0,
+    "width": 84,
+    "height": 82
+  },
+  "svgFormat": "Compatibility wrappers containing the unchanged original raster; not editable vector artwork",
+  "legacyDirectory": "legacy-phase1"
+}

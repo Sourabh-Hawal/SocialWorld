@@ -1,0 +1,12 @@
+@import url("/branding/tokens.css");
+
+* { box-sizing: border-box; }
+html { font-family: var(--sw-font); background: var(--sw-canvas); }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, textarea, select { font: inherit; }
+:focus-visible { outline: 3px solid color-mix(in srgb, var(--sw-secondary) 70%, white); outline-offset: 3px; }
+.status { display: inline-flex; align-items: center; gap: .55rem; margin: 0; font-weight: 700; }
+.statusDot { width: .7rem; height: .7rem; border-radius: 999px; background: currentColor; }
+.statusHealthy { color: var(--sw-secondary); }
+.statusError { color: #b42318; }
+.statusPending { color: var(--sw-muted); }

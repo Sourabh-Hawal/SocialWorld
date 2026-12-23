@@ -1,0 +1,269 @@
+{
+  "browser": "Installed Google Chrome headless",
+  "scenarios": [
+    {
+      "scenario": "desktop",
+      "title": "SocialWorld - approved static logo",
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "loaded": true,
+      "noOverflow": true,
+      "noMotion": true,
+      "stableLayout": true,
+      "nativeBounds": true,
+      "reducedMotion": false,
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "images": [
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 96,
+          "height": 63.046875,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 169,
+          "height": 111,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 169,
+          "height": 111,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 96,
+          "height": 63.046875,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-icon.svg",
+          "naturalWidth": 84,
+          "naturalHeight": 82,
+          "width": 48,
+          "height": 46.84375,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-icon.svg",
+          "naturalWidth": 84,
+          "naturalHeight": 82,
+          "width": 32,
+          "height": 31.234375,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-favicon.svg",
+          "naturalWidth": 64,
+          "naturalHeight": 64,
+          "width": 16,
+          "height": 16,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "scenario": "mobile",
+      "title": "SocialWorld - approved static logo",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "loaded": true,
+      "noOverflow": true,
+      "noMotion": true,
+      "stableLayout": true,
+      "nativeBounds": true,
+      "reducedMotion": false,
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "images": [
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 96,
+          "height": 63.046875,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 169,
+          "height": 111,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 169,
+          "height": 111,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 96,
+          "height": 63.046875,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-icon.svg",
+          "naturalWidth": 84,
+          "naturalHeight": 82,
+          "width": 48,
+          "height": 46.84375,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-icon.svg",
+          "naturalWidth": 84,
+          "naturalHeight": 82,
+          "width": 32,
+          "height": 31.234375,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-favicon.svg",
+          "naturalWidth": 64,
+          "naturalHeight": 64,
+          "width": 16,
+          "height": 16,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        }
+      ]
+    },
+    {
+      "scenario": "reduced-motion",
+      "title": "SocialWorld - approved static logo",
+      "viewport": 390,
+      "scrollWidth": 390,
+      "loaded": true,
+      "noOverflow": true,
+      "noMotion": true,
+      "stableLayout": true,
+      "nativeBounds": true,
+      "reducedMotion": true,
+      "themes": [
+        "light",
+        "dark"
+      ],
+      "images": [
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 96,
+          "height": 63.046875,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 169,
+          "height": 111,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 169,
+          "height": 111,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-approved-logo.png",
+          "naturalWidth": 169,
+          "naturalHeight": 111,
+          "width": 96,
+          "height": 63.046875,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-icon.svg",
+          "naturalWidth": 84,
+          "naturalHeight": 82,
+          "width": 48,
+          "height": 46.84375,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-icon.svg",
+          "naturalWidth": 84,
+          "naturalHeight": 82,
+          "width": 32,
+          "height": 31.234375,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        },
+        {
+          "file": "socialworld-favicon.svg",
+          "naturalWidth": 64,
+          "naturalHeight": 64,
+          "width": 16,
+          "height": 16,
+          "animation": "none",
+          "transition": "0s",
+          "transform": "none"
+        }
+      ]
+    }
+  ]
+}

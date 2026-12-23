@@ -1,0 +1,9 @@
+.page { display: grid; gap: 1.25rem; max-width: 54rem; margin: 0 auto; }
+.header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.eyebrow { margin: 0; color: var(--sw-secondary); font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 800; }
+.status { padding: .4rem .7rem; border: 1px solid color-mix(in srgb, var(--sw-secondary) 25%, var(--sw-soft-border)); border-radius: 999px; color: var(--sw-secondary); font-size: .75rem; font-weight: 750; }
+.card { display: grid; justify-items: start; gap: 1rem; padding: clamp(1.5rem, 5vw, 4rem); border: 1px solid var(--sw-soft-border); border-radius: 1.5rem; background: linear-gradient(135deg, var(--sw-surface), color-mix(in srgb, var(--sw-primary) 7%, var(--sw-surface))); box-shadow: var(--sw-shadow); }
+.icon { display: grid; place-items: center; width: 3.8rem; height: 3.8rem; border-radius: 1.2rem; background: var(--sw-primary); color: var(--sw-on-primary); font-size: 1.7rem; }
+h1 { max-width: 15ch; margin: 0; font-size: clamp(2rem, 5vw, 3.8rem); letter-spacing: -.045em; line-height: 1.05; }
+.card p { max-width: 38rem; margin: 0; color: var(--sw-muted); font-size: 1.05rem; line-height: 1.7; }
+.action { display: inline-flex; padding: .75rem 1rem; border-radius: .75rem; background: var(--sw-primary); color: var(--sw-on-primary); font-weight: 750; text-decoration: none; }

@@ -1,0 +1,28 @@
+.logo {
+  display: inline-block;
+  max-width: 100%;
+  line-height: 0;
+  vertical-align: middle;
+  background: var(--sw-logo-surface, #ffffff);
+  border-radius: 0.5rem;
+}
+
+.image {
+  display: block;
+  width: var(--sw-logo-width);
+  max-width: 100%;
+  height: auto;
+}
+
+.small { --sw-logo-width: 96px; --sw-icon-width: 32px; }
+.medium { --sw-logo-width: 128px; --sw-icon-width: 48px; }
+.large { --sw-logo-width: 169px; --sw-icon-width: 72px; }
+.iconOnly .image { width: var(--sw-icon-width); }
+
+.logo,
+.image {
+  animation: none;
+  transition: none;
+  transform: none;
+  filter: none;
+}

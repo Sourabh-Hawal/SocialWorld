@@ -1,0 +1,24 @@
+.feed { display: grid; gap: 1rem; min-width: 0; }
+.heading, .header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .8rem; }
+.heading h2 { margin: .25rem 0; font-size: 1.25rem; }
+.eyebrow { margin: 0; color: var(--sw-secondary); font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.card, .state { padding: clamp(1rem, 3vw, 1.4rem); border: 1px solid var(--sw-soft-border); border-radius: 1rem; background: var(--sw-surface); }
+.card { display: grid; gap: .85rem; box-shadow: var(--sw-shadow); overflow: hidden; min-width: 0; }
+.header time, .location, .author span { color: var(--sw-muted); font-size: .78rem; }
+.author { display: grid; gap: .2rem; text-decoration: none; color: var(--sw-text); }
+.author:hover strong, .detail { color: var(--sw-primary); }
+.location, .caption { margin: 0; line-height: 1.6; overflow-wrap: anywhere; }
+.caption { white-space: pre-wrap; }
+.photos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: .6rem; border-radius: .8rem; }
+.photo, .placeholder { flex: 0 0 100%; width: 100%; height: clamp(12rem, 45vw, 28rem); object-fit: contain; scroll-snap-align: start; background: color-mix(in srgb, var(--sw-primary) 6%, var(--sw-canvas)); border-radius: .8rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; margin: 0; padding: 0; color: var(--sw-secondary); font-size: .8rem; }
+.tags a { color: inherit; text-underline-offset: .2em; overflow-wrap: anywhere; }
+.detail { justify-self: start; font-size: .82rem; font-weight: 750; text-underline-offset: .2em; }
+.button { min-height: 2.75rem; padding: .6rem 1rem; border: 1px solid var(--sw-border); border-radius: .7rem; background: var(--sw-surface); color: var(--sw-primary); cursor: pointer; font-weight: 800; }
+.button:disabled { opacity: .6; cursor: wait; }
+.button:focus-visible, .detail:focus-visible, .author:focus-visible { outline: 3px solid var(--sw-primary); outline-offset: 3px; }
+.state { margin: 0; color: var(--sw-muted); font-size: .88rem; line-height: 1.6; }
+.state h3 { color: var(--sw-text); margin: 0; }
+.state a, .location a { color: var(--sw-primary); }
+.state [role="alert"] { color: var(--sw-text); }
+.srOnly { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }

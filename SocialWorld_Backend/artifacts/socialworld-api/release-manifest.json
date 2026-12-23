@@ -1,0 +1,309 @@
+﻿{
+    "Application":  "SocialWorld.Api",
+    "Configuration":  "Release",
+    "CreatedUtc":  "2026-12-10T10:46:54.9604459Z",
+    "Runtime":  "framework-dependent",
+    "SelfContained":  false,
+    "Files":  [
+                  {
+                      "Path":  "appsettings.Development.json",
+                      "Sha256":  "2CB35D3F874EBEC4F90726A1C3619AE7090D9BC3B357FAE5521B0F7B116563E8"
+                  },
+                  {
+                      "Path":  "appsettings.json",
+                      "Sha256":  "64BF25B7AD1BF46B9F4EBCA12300A1387BDAB5106BA8C2D8B9FE05DC7DF20077"
+                  },
+                  {
+                      "Path":  "Azure.Core.dll",
+                      "Sha256":  "F87221287BDE26EAC8B932DA37DB8A9ED2998E1E0559408585A48339A625D938"
+                  },
+                  {
+                      "Path":  "Azure.Identity.dll",
+                      "Sha256":  "C2D572E9BE14A4D686C18D8DA6EF548503C2817B76A5ADA742D641F3A7CF5831"
+                  },
+                  {
+                      "Path":  "Microsoft.AspNetCore.Authentication.JwtBearer.dll",
+                      "Sha256":  "6AA38A3D01CC3E9BFD6EE5CC7C882F4D0399CFB807E52F19FF458F355A31851B"
+                  },
+                  {
+                      "Path":  "Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll",
+                      "Sha256":  "7C4D1A714AA878935A99C33A5DF24DD1854A5577E55D4632E63E1F15D7E55FBF"
+                  },
+                  {
+                      "Path":  "Microsoft.AspNetCore.OpenApi.dll",
+                      "Sha256":  "ED704F63DE95981F91DED8D0CC7642AD73C455B54E741B18DD42E9E44E60C51F"
+                  },
+                  {
+                      "Path":  "Microsoft.Bcl.AsyncInterfaces.dll",
+                      "Sha256":  "136D5965CF4768E8420B547A8BDDEA882921F426C371833D558A858A2F0C235A"
+                  },
+                  {
+                      "Path":  "Microsoft.Bcl.Cryptography.dll",
+                      "Sha256":  "91C6BAB93638C268569A38BC87770A5E3EF9932676F5B7A6D47AEF4208062925"
+                  },
+                  {
+                      "Path":  "Microsoft.Data.SqlClient.dll",
+                      "Sha256":  "5E40C6A8B1AE4D0A925A8088D9B9C60F56DA70818CF0D5209CCE7525B7A392F8"
+                  },
+                  {
+                      "Path":  "Microsoft.EntityFrameworkCore.Abstractions.dll",
+                      "Sha256":  "24596B62AC0546C641E308A06BB9EA4BB153E9A776ED2311E730832465F34F5D"
+                  },
+                  {
+                      "Path":  "Microsoft.EntityFrameworkCore.dll",
+                      "Sha256":  "87FAF0BF54DE5F62C7D30EB686018B11C53D4ACF6C280ADB39965B303C5B2B59"
+                  },
+                  {
+                      "Path":  "Microsoft.EntityFrameworkCore.Relational.dll",
+                      "Sha256":  "078AD42527C893D858E1C48B7EDC5A0EC755C60B28395E996BC438EDE3555CF0"
+                  },
+                  {
+                      "Path":  "Microsoft.EntityFrameworkCore.SqlServer.dll",
+                      "Sha256":  "DCFBC092BE90579B69FFB87D9C082476E8F4323FC46FFA50A164C4ABABB18412"
+                  },
+                  {
+                      "Path":  "Microsoft.Extensions.DependencyModel.dll",
+                      "Sha256":  "0D7FAE30684654FA9173AD248AB41B713A48D81DF0EF446EE4E40C8D380893E8"
+                  },
+                  {
+                      "Path":  "Microsoft.Identity.Client.Broker.dll",
+                      "Sha256":  "C89854B2BCDE4401B80552063EA9166EFCC523EDCDDEC79C9C3DEF04BF7C745F"
+                  },
+                  {
+                      "Path":  "Microsoft.Identity.Client.dll",
+                      "Sha256":  "F9BC295D0011112FE4D7D8A728A27A38627739DF6CD144C8402B5DAE03BF40AF"
+                  },
+                  {
+                      "Path":  "Microsoft.Identity.Client.Extensions.Msal.dll",
+                      "Sha256":  "741CF55CADCA6E0C5913BD1FAD11D0CD1D82EE2AFEA9BD95A94843AA6FA3A9D9"
+                  },
+                  {
+                      "Path":  "Microsoft.Identity.Client.NativeInterop.dll",
+                      "Sha256":  "AB9315EDF6DCC91F26F20BCE51E11B75D5BD4E673B44A3784CF3752555BBDBD3"
+                  },
+                  {
+                      "Path":  "Microsoft.IdentityModel.Abstractions.dll",
+                      "Sha256":  "84A6C307FE84453C9FC3A1AF45BF2302B5D2ABA4D5B9BFB7D581D6A28787461F"
+                  },
+                  {
+                      "Path":  "Microsoft.IdentityModel.JsonWebTokens.dll",
+                      "Sha256":  "4F61FD3D3F5003951A09CDD27FFDC3C4841A158D27A6D7247BE3E5939E7DAB32"
+                  },
+                  {
+                      "Path":  "Microsoft.IdentityModel.Logging.dll",
+                      "Sha256":  "2BC4582AE62236F066901A7DCB2A88D04A181AD1978F2DB2F4314DF6AE1A50C6"
+                  },
+                  {
+                      "Path":  "Microsoft.IdentityModel.Protocols.dll",
+                      "Sha256":  "40ADA0B98384788970117CADF63863EDD99BD5BD6FB8076F6DA68D65F6DBDA4F"
+                  },
+                  {
+                      "Path":  "Microsoft.IdentityModel.Protocols.OpenIdConnect.dll",
+                      "Sha256":  "7921AEF6FA1DA2E563A237DDA129B12407AC6C56448BB0EB7EEBC59BB6C6BABB"
+                  },
+                  {
+                      "Path":  "Microsoft.IdentityModel.Tokens.dll",
+                      "Sha256":  "106DB045348A9B767F3002D4EC3BB582C9141F6D8E9966E1E0AD58A71BA42B8B"
+                  },
+                  {
+                      "Path":  "Microsoft.OpenApi.dll",
+                      "Sha256":  "DAE97412C5804DA0906639014CB6BD73B2CF37AD02DA95437DED59578946E6E9"
+                  },
+                  {
+                      "Path":  "Microsoft.SqlServer.Server.dll",
+                      "Sha256":  "A9DCA1B42BC875F966B78B2C0880E62B838F0ED6567166D7F1F07AE4B76EC4BF"
+                  },
+                  {
+                      "Path":  "Serilog.AspNetCore.dll",
+                      "Sha256":  "A550C57DF7A04EDBED00DA036FC14BE12ACD0D425B7401855975FB628E3DBADA"
+                  },
+                  {
+                      "Path":  "Serilog.dll",
+                      "Sha256":  "9FBF7441A9BDC9459652DC66E18F008040651F14CB8D7A7BB806AC4A8B722D10"
+                  },
+                  {
+                      "Path":  "Serilog.Extensions.Hosting.dll",
+                      "Sha256":  "3E6D0284179EE0E1C197568FD79B58F869D15298FFF8ECB8447322FE87D44F47"
+                  },
+                  {
+                      "Path":  "Serilog.Extensions.Logging.dll",
+                      "Sha256":  "80D3EDBE3E3AC0B4C5BC764474220E7DA11DF8D285E0098F3DC1B65A734C8507"
+                  },
+                  {
+                      "Path":  "Serilog.Formatting.Compact.dll",
+                      "Sha256":  "319FBCEFC2161DD50CCDD8D60B30EDEE48A09F794AEDB28421A23F35DDD670D9"
+                  },
+                  {
+                      "Path":  "Serilog.Settings.Configuration.dll",
+                      "Sha256":  "EC8CFD1F8970A44E2AA3F7BCC71116CA2691B196564BFF83E3E3EAD0C1143B67"
+                  },
+                  {
+                      "Path":  "Serilog.Sinks.Console.dll",
+                      "Sha256":  "DC88002DDD9F5FD0FFEC9A6568EF89954671F60F2C9161593EE78932538C1E3E"
+                  },
+                  {
+                      "Path":  "Serilog.Sinks.Debug.dll",
+                      "Sha256":  "DF543D3DF8BD00D72E5EB2B9B2A15E67A6E4D10C13834DE4CEDBF500B8793E01"
+                  },
+                  {
+                      "Path":  "Serilog.Sinks.File.dll",
+                      "Sha256":  "4F4282671C2AC68284B4DC99F7A76EAC9CBD4E659978CEF642CFF9E6C01B676D"
+                  },
+                  {
+                      "Path":  "SocialWorld.Api.deps.json",
+                      "Sha256":  "4CC96EB6AAC9B029AE66D1428EDDA53B52FD3182C0B4C56ACD6FFDBF9E76CA83"
+                  },
+                  {
+                      "Path":  "SocialWorld.Api.dll",
+                      "Sha256":  "DF7A7636CAC46E4050A7D39A89B7AC552D6903EAFF8B4AF6A37BDEF9471FDA2B"
+                  },
+                  {
+                      "Path":  "SocialWorld.Api.exe",
+                      "Sha256":  "293895E325438D53CC4F2EA2E906D2B57579CD3CC5F31F6BA2F80D5E2415195D"
+                  },
+                  {
+                      "Path":  "SocialWorld.Api.runtimeconfig.json",
+                      "Sha256":  "94B92D437D5BE753FF0BA94AF9064DBD50F8BF1A7459DEBBEDF6CB5699910D50"
+                  },
+                  {
+                      "Path":  "SocialWorld.Api.staticwebassets.endpoints.json",
+                      "Sha256":  "C1686417E8D5C31BBA969F12B6F3D2B35E6609ADB5CA42F212261A3A02771AAC"
+                  },
+                  {
+                      "Path":  "SocialWorld.Application.dll",
+                      "Sha256":  "6F81B9BF35A353D96BA30B16BCC34AA6E7CAE7C90C21578F01E5EC63EC90967E"
+                  },
+                  {
+                      "Path":  "SocialWorld.Domain.dll",
+                      "Sha256":  "E1C1188AC6B082D21FA3BEBFF3FC0070AF5F65235355016FCE96619C8C69CE93"
+                  },
+                  {
+                      "Path":  "SocialWorld.Infrastructure.dll",
+                      "Sha256":  "A18E659CD291B4BFF26B99092FEA7D63D122F919EE139E3F1B3B49A3F5FC7E01"
+                  },
+                  {
+                      "Path":  "Swashbuckle.AspNetCore.SwaggerUI.dll",
+                      "Sha256":  "049DD9177DC6789B95B566B4C7F5B896AF9EE7FBF8BA2507A44D7339A22316EF"
+                  },
+                  {
+                      "Path":  "System.ClientModel.dll",
+                      "Sha256":  "3C4062071D51B56D7B64E12E98F195692FE58CBC907F0252D1BA5D90A366B965"
+                  },
+                  {
+                      "Path":  "System.Configuration.ConfigurationManager.dll",
+                      "Sha256":  "1691863E2C9476081AF4F50A9EE60A14ACD42E5705BA745469217930EDB7AA35"
+                  },
+                  {
+                      "Path":  "System.IdentityModel.Tokens.Jwt.dll",
+                      "Sha256":  "3D55B14EABADAF18AEFEA2C4EB085428E0485063AE3EA91CAC072E3B5F951A83"
+                  },
+                  {
+                      "Path":  "System.Memory.Data.dll",
+                      "Sha256":  "BAE79A4FF6E8FCFB65A3D88EB53D281898E699E5471EBD780843E5616753F0C3"
+                  },
+                  {
+                      "Path":  "System.Security.Cryptography.ProtectedData.dll",
+                      "Sha256":  "520B3AE88B5DAA4752CD59631CD25332CAFCCFBBE24866D3FEFB162DD2034309"
+                  },
+                  {
+                      "Path":  "web.config",
+                      "Sha256":  "D6ED25241C85B9AAAB160C0D7E20A8DDD090A73C5B1C6B83F993DBC7CF4364FA"
+                  },
+                  {
+                      "Path":  "cs/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "561FD29C842C27A97ABBFFE12400597DEC99B269BB3D26A289DD5C176A88FDAC"
+                  },
+                  {
+                      "Path":  "de/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "1134A7105B5C0297B861340129FF24AF672A7EB0990C70C4E4F2E8A169D843BF"
+                  },
+                  {
+                      "Path":  "es/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "7AFB4660D008F03666C041A26CFE5BB34629B6D4D1AAED98DF881AD33732AFAF"
+                  },
+                  {
+                      "Path":  "fr/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "5A31E85A20D75E852C9DEA6BC2FA7DDAA16B43B135839BEDC52C8FBEE5F35D4C"
+                  },
+                  {
+                      "Path":  "it/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "4662F53808935925FBC5E12C8589F5F14457599E0ADD075A6E5682933BC761FD"
+                  },
+                  {
+                      "Path":  "ja/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "5A3C48D975F273893D32D068A69295617EE2DC9DCB75B60735C308D7BA6BEF38"
+                  },
+                  {
+                      "Path":  "ko/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "0F26736443BE2C377C243394AAFF627ADD036D5FC6FC05B73D1BB113C1AE8EAD"
+                  },
+                  {
+                      "Path":  "pl/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "722436C4726622924B8C824EAF79699632525E617018AAF8423E78E5874C53E7"
+                  },
+                  {
+                      "Path":  "pt-BR/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "A6AA860D1FF1502B373E8C36F1DF669B2A25F370B7433C1713F8AFC4CD9C1D35"
+                  },
+                  {
+                      "Path":  "ru/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "18C44101097613AB3F86A495B924E1A09EBB3FAF68741978737358FCB3EB6FBF"
+                  },
+                  {
+                      "Path":  "runtimes/linux-x64/native/libmsalruntime.so",
+                      "Sha256":  "74B3915898F387982DE19677C157E6DFF45F6E116B7FA9026E4A491BDF51D023"
+                  },
+                  {
+                      "Path":  "runtimes/osx-arm64/native/msalruntime_arm64.dylib",
+                      "Sha256":  "1E36B7BC708C467A259B7A33DF8FD1C150027953DD8A7F550B8DA241622D2DEB"
+                  },
+                  {
+                      "Path":  "runtimes/osx-x64/native/msalruntime.dylib",
+                      "Sha256":  "AA57C18B28EBA92CCAC0D18C8EBE2F782B90F84ABC7C47B1B7951A548B72D34F"
+                  },
+                  {
+                      "Path":  "runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll",
+                      "Sha256":  "456036D24E04F605BE8A969034A7BBA670E76D93FD0CA949AA540B6D7C9932C3"
+                  },
+                  {
+                      "Path":  "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll",
+                      "Sha256":  "2169A8917C3CB43DD7B3E951ED51FDF0A5BF3A2B7AC42DAB16E7C1C60DD3C40D"
+                  },
+                  {
+                      "Path":  "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll",
+                      "Sha256":  "2568D3B42F7A607C9E81BDE6DE99C84C0880B2E0AACAA6122FF474F589A4356C"
+                  },
+                  {
+                      "Path":  "runtimes/win-arm64/native/msalruntime_arm64.dll",
+                      "Sha256":  "75A9174E5F6FDE56D113F920110DC718D651C8F3DFCDB47C0956A938330836C2"
+                  },
+                  {
+                      "Path":  "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll",
+                      "Sha256":  "4B699D5208390414848B2165F8AE442504852AFD87221169233A5D7C7BDA4FF9"
+                  },
+                  {
+                      "Path":  "runtimes/win-x64/native/msalruntime.dll",
+                      "Sha256":  "060FF9A4D78ED94498618B0B5255F0CC17693CD4A436A23DE759DFC79DAED21D"
+                  },
+                  {
+                      "Path":  "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll",
+                      "Sha256":  "817AE569B1B00EA746CDEDA3328CCCC552F27DAEF729812E928854A1C32499AB"
+                  },
+                  {
+                      "Path":  "runtimes/win-x86/native/msalruntime_x86.dll",
+                      "Sha256":  "549DBA086F8BA3D25B9D2A4784F4880C6D6E6AA353B29234CE62D95122CA28AA"
+                  },
+                  {
+                      "Path":  "tr/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "BD8F65A1711C7345FD3FA4745E9B482EF2205AA8C4D8C7EE0EB09CC58D074194"
+                  },
+                  {
+                      "Path":  "zh-Hans/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "B1433731D034FD0F558347D20F9049E88FFAC8FD3C0973451108CC363BDA3107"
+                  },
+                  {
+                      "Path":  "zh-Hant/Microsoft.Data.SqlClient.resources.dll",
+                      "Sha256":  "E16C4E56036EDA6958F20F1ECF5A96AE879628ED89C200B1154FBAFF70FFA31A"
+                  }
+              ]
+}
